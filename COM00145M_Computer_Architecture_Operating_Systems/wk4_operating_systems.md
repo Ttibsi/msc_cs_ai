@@ -188,6 +188,7 @@ in hardware at once
 Process Parallelism
 - This is "true parallelism" and has to be implemented at the hardware level
 - Multiprocessor systems can allocate process to separate CPU cores.
+- Shared Memory architecture - multiple CPU cores sharing data in a multiprocessor system
 
 Decreasing the amount of time between each context switch would increase the relative
 amount of context switching overhead
