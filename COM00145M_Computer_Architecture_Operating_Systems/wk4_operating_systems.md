@@ -192,4 +192,5 @@ Process Parallelism
 Decreasing the amount of time between each context switch would increase the relative
 amount of context switching overhead
 
-
+pthreads - the standard C threading interface from posix, introduced in 1995
+    - `man 7 pthreads` (I don't know why it's in section 7, not section 3)
