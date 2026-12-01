@@ -178,7 +178,7 @@ Thread Level Parallelism (TLP) - Newer advances instead add more cores to run th
 in parallel instead of instruction-level parallelism
 Each core can have it's own scheduler.
 
-HYperthreading/SMT - a technique that attempts to offset the cost of task switching by
+Hyperthreading/SMT - a technique that attempts to offset the cost of task switching by
 duplicating the state of related circuits in the core, so that there are multiple threads
 in hardware at once
     - SMT = Simultaneous multithreading.
