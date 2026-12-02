@@ -3,4 +3,39 @@
 * Demonstrate an understanding of Operating systems models and hierarchies, types and standards in brief- Linux, Dos, OSX, graphical OS, and has awareness of specialised OS eg RTOS
 * Show appreciation of how programs run, scheduling, and how their characteristics can be measured, and implications for resource utilisation, memory management, and the relevance of recent processor developments in supporting OS capabilities.
 
-### Lesson 1 - 
+### Lesson 1 - Going Deeper
+Static memory allocation - allocating memory as soon as the program is
+started, and retaining that fixed amount of memory for as long as the
+program is running.
+
+Dynamic memory allocation - using a kernal function to request space on the
+heap during program execution. In C, this is `malloc` family.
+
+There's also the "standard" memory, that is allocated on the stack instead.
+
+Any memory allocated has to be released back to the OS. This is called "freeing"
+or "releasing" memory. memory doesn't have to be freed in the order it's
+allocated, which can result in memory fragmentation where some memory has been
+freed by the space next to it in RAM hasn't. This has a performance
+implication.
+
+Static linking - all libraries are compiled down into the executable
+    - Larger executable size
+    - repeated code on the system
+    - Faster execution speed
+Dynamic linking - libraries are loaded into memory as they're called.
+    - Requires the user to install the libraries too
+    - Initial memory footprint of the executable is smaller
+    - Once a library is no longer needed, it can be unloaded
+
+In theory, a process should not be able to access another process's
+memory unless the OS explicitly states so. This is for security and
+resilience.
+
+Virtual memory
+* Also called logical memory
+* logical address space can be larger than the physical address space
+* Most logical memory is stored on a longer-term storage medium such as an SSD
+* This memory can be swapped onto physical memory when required
+* The process of flipping between virtual and physical memory is called
+"swapping" or "paging".
