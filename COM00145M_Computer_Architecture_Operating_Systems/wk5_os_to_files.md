@@ -39,3 +39,33 @@ Virtual memory
 * This memory can be swapped onto physical memory when required
 * The process of flipping between virtual and physical memory is called
 "swapping" or "paging".
+* Paging has performance penalties, as you have to take time to move the values
+from virtual to physical memory and vice-versa.
+* Thrashing - two processes fighting for limited physical memory and constantly
+swapping. In this scenario, a lot of time is spent waiting for disk transfers
+to catch up. The obvious solution is to "buy more ram lol"
+
+IPC - Inter-Process Communication - two processes intentionally communicating
+in a way that is controlled by the OS
+Pipe - a one-way condiut for sending data, usually a kernal/OS controlled
+function
+    - Usually a buffer of a few thounsand bytes
+    - FIFO object
+    - Created at runtime by a process - they can only exist between threads/processes
+        created by the root process
+    - A named pipe has a fixed name and can be looked up by a process to see
+        if it exists/has been created by another process.
+        - This allows for pipes between processes that don't share a root
+
+Message queues and producer-consumer models
+- point-to-point - single producer, single consumer
+- fan-out - single producer, multiple consumers (1-many)
+- fan-in - multiple producers, single consumer (many-1)
+- collective - multiple producers, multiple consumers
+
+Message queue - a process that can post information to a queue to send to
+multiple processes.
+    - Any of multiple consumer processes can take the next message from the
+    queue and process it.
+    - the consumers can choose to put the message back in the process if needed
+
