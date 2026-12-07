@@ -69,3 +69,24 @@ multiple processes.
     queue and process it.
     - the consumers can choose to put the message back in the process if needed
 
+Partitioning - creating regions on a drive that are managed separately
+Fixed size partitioning - regions are created once with given sizes, these don't
+    all have to be equally sized.
+
+Page table - stores the frame location for each page of the process (in logical memory?)
+    - This uses a hash table data structure.
+Page Fault - when the memory is moved from RAM to a disc. This is NOT an actual fault.
+Demand paging - each page of a process is brought into memory only when it's needed.
+
+---
+Physical memory - The actual volatile memory on a computer's circuits, usually called RAM.
+(Random Access Memory). This is a restriction only in that it limits the number of processes
+that can be active at any one time.
+
+Virtual memory - this is using non-volatile memory, such as a hard drive, in place of RAM to
+allow for more processes and data to be stored. Information is stored in virtual memory in
+a process called swapping or paging.
+
+Thrashing is the repeated swapping of memory from physical to virtual memory. Each process
+swap involves searching and moving values around, and repeatedly doing this will slow down
+each process and incur more swap time as disk access and reading is relatively slow.
