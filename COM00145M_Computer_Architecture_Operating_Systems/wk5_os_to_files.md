@@ -90,3 +90,30 @@ a process called swapping or paging.
 Thrashing is the repeated swapping of memory from physical to virtual memory. Each process
 swap involves searching and moving values around, and repeatedly doing this will slow down
 each process and incur more swap time as disk access and reading is relatively slow.
+
+### Lesson 2 - File Systems
+In a file system, every file is a separate data entity.
+
+Disks are broken into sectors of a set size. If a file is exactly that size, great
+Otherwise, it's likely there will be empty space.
+
+As files can go over multiple sectors, their parts have to be tracked using a
+File Allocation Table.
+
+File systems 
+* track identities of files on a disk
+* knows which sectors relate to which file
+* confirms to a standard to make disks available across systems
+* achieves a degree of efficiency
+* fault tolerance
+* May provide security
+
+Not every drive will have a boot sector, but the ones storing OS's will as 
+they need to be booted from. Other drives can just be used as secondary
+storage drives
+
+Spanned volumes - multiple drives combined into one volume/pool of memory
+    - RAID utilises this
+
+File compression - allows for a file to take up less space on the disk than
+it will when it's loaded into RAM.
