@@ -100,7 +100,7 @@ Otherwise, it's likely there will be empty space.
 As files can go over multiple sectors, their parts have to be tracked using a
 File Allocation Table.
 
-File systems 
+File systems
 * track identities of files on a disk
 * knows which sectors relate to which file
 * confirms to a standard to make disks available across systems
@@ -108,7 +108,7 @@ File systems
 * fault tolerance
 * May provide security
 
-Not every drive will have a boot sector, but the ones storing OS's will as 
+Not every drive will have a boot sector, but the ones storing OS's will as
 they need to be booted from. Other drives can just be used as secondary
 storage drives
 
@@ -117,3 +117,20 @@ Spanned volumes - multiple drives combined into one volume/pool of memory
 
 File compression - allows for a file to take up less space on the disk than
 it will when it's loaded into RAM.
+
+### Task 1 - File Systems Knowledge Check
+* Disk 1 is split into two partitions of roughly 75%/25% split
+* Volume C is pooled together across two drives
+* Disk 4 has a boot partition of roughly 25%, meaning it's the only bootable
+drive in the diagram
+
+Three ways in which the ability to access and change a file can be controlled by an OS
+* Moving a file's contents to different sectors during defragmentation
+* Change permission on a file (read-only)
+* Hide the file or parent directory
+* Set the file to be owned by a specific group
+
+Root directory - the top of a directory structure, usually represented by a tree,
+with permissions applied to every subdirectory and file
+Symbolic Link - a type of file in one directory path that links to a file or subdirectory
+in another path on the filesystem
