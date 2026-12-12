@@ -115,8 +115,6 @@ storage drives
 Spanned volumes - multiple drives combined into one volume/pool of memory
     - RAID utilises this
 
-File compression - allows for a file to take up less space on the disk than
-it will when it's loaded into RAM.
 
 ### Task 1 - File Systems Knowledge Check
 * Disk 1 is split into two partitions of roughly 75%/25% split
@@ -134,3 +132,17 @@ Root directory - the top of a directory structure, usually represented by a tree
 with permissions applied to every subdirectory and file
 Symbolic Link - a type of file in one directory path that links to a file or subdirectory
 in another path on the filesystem
+
+### Lesson 3 - File Formats and Storage Options
+File compression - allows for a file to take up less space on the disk than
+it will when it's loaded into RAM.
+
+Huffman compression and LZSS compression.
+
+file encryption - transform the data into another form using a mathematical
+process. There are multiple algorithms.
+
+File formats
+* The file extension tells the program what type it is
+* Files usually have a header containing essential information
+    *ex: version of the file format
