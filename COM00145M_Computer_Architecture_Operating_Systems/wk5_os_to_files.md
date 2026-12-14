@@ -68,6 +68,7 @@ multiple processes.
     - Any of multiple consumer processes can take the next message from the
     queue and process it.
     - the consumers can choose to put the message back in the process if needed
+    - Message queues send structured data, whereas a pipe only sends a byte stream
 
 Partitioning - creating regions on a drive that are managed separately
 Fixed size partitioning - regions are created once with given sizes, these don't
@@ -146,3 +147,26 @@ File formats
 * The file extension tells the program what type it is
 * Files usually have a header containing essential information
     *ex: version of the file format
+
+File size is not always the same as the amount of space taken up on a drive,
+due to the usage of sectors. If a file doesn't fill a whole sector, the drive
+space taken will also include any empty parts of a sector.
+
+Compression ratio = old size / new size
+
+Compression efficiency depends on:
+    * Quality of the algorithm
+    * The file type - some algorithms are better for specific data types
+
+Run Length Encoding
+* lossess data compression
+* Converts a sequence of bytes into a count of bytes. Ex
+```
+a,a,a,a,a,b,b,b,c
+```
+will be encoded into
+```
+5,a,3,b,1,c
+```
+Because there are 5 `a` chars, 3 `b` chars and 1 `c` char.
+* useful for encoding pixels on a screen
