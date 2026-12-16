@@ -29,4 +29,23 @@ the same resources.
 
 Bridge - a network component used to connect two networks or buses together.
     - Can also be used to split a network into Segments for performance purposes.
+    - Bridges can have more than 2 networks.
+        - "multi-port" bridges are more commonly known as Switches or Hubs
 
+hub - recieves packets on any incoming port and sends them to all other ports
+switch - acts as an interchange between 3+ segments
+    - multiple switches can connect the same segments in a form of redundancy
+
+    - "multicast address" is a form of address a sender node gives to a switch
+    to route packets to multiple reciever devices at once
+
+Routing - the process network hardware uses to decide which network path traffic
+    should be sent down.
+    - A dedicated router is designedto connect a LAN to a larger system
+
+Client-Server architecture
+    - When a client machine needs a resource, it sends a request to the server
+    - the server interprets the request and issues a response based on what action was taken
+
+Each ethernet adapter has a globally-unique 48-bit address that is stored in
+non-volatile memory on the adapter
