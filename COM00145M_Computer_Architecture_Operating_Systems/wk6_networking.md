@@ -49,3 +49,15 @@ Client-Server architecture
 
 Each ethernet adapter has a globally-unique 48-bit address that is stored in
 non-volatile memory on the adapter
+
+# Lesson 2 - Getting Connected
+MAC address - Media Access Control address
+    - assigned by the manufacturer to every network card and wifi controller
+    - six pairs of hex numbers, 256^6 possible unique codes
+
+IP address - dynamic identifier
+    - 256^4 possible addresses
+    - made up of 4 parts o 8-bit numberical fields
+
+////// up to page 15
+
