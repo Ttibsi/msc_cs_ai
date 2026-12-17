@@ -58,6 +58,17 @@ MAC address - Media Access Control address
 IP address - dynamic identifier
     - 256^4 possible addresses
     - made up of 4 parts o 8-bit numberical fields
+    - Assigned by internet providers
+    - stored in a globally accessible database - DNS
+        - DNS - Domain Name Server
+        - Translates a domain name into an IP address
+    - Machines may be assigned IPs independantly within a LAN
 
-////// up to page 15
+Certain IP ranges are reserved for internal/LAN use only:
+    - 10.x.x.x
+    - 172.16.x.x
+    - 192.168.x.x
 
+When a new machine is connected to a local network, DHCP sets the
+new internal/LAN IP
+    DHCP = Dynamic Host Configuration Protocol
