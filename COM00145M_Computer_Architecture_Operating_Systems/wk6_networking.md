@@ -72,3 +72,27 @@ Certain IP ranges are reserved for internal/LAN use only:
 When a new machine is connected to a local network, DHCP sets the
 new internal/LAN IP
     DHCP = Dynamic Host Configuration Protocol
+
+Network services rely on a few protocols to communicate over
+* SSH
+* FTP
+* HTTP
+* SMTP - Simple Main Transfer Protocol, used for emails
+* POP - Post office protocol, used for emails
+* CGI - Common Gateway Interface, a mechanism by which servers exchange data
+* X11 - essential for remote GUI windowing
+
+Sockets - a communication approach
+    - a server has a socket ID assigned when it starts a connection
+    - A client also has a socket ID assigned, when it attempts to link to a server
+    - very similar to pipes, but over an IP network
+    - All sockets up to 1023 are reserved for specific purposes
+
+Distributed system - the functionality of an application is spread across multiple systems
+
+IP Addresses:
+* TCP is a protocol that builds on IP addresses to provide bidirectional connections
+* Internet hosts can have different host byte orders (big/little endian)
+    * `htonl`/`htons` - host to network long/short
+    * `ntohl`/`ntohs` - network to host long/short
+
